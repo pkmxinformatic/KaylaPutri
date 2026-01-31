@@ -1,0 +1,112 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #813454, #6e213f);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== TOMBOL KEMBALI ===== */
+.back-wrapper {
+  margin: 20px 40px;
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  padding: 8px 14px;
+  background-color: #e5e7eb;
+  color: #1e1e2f;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #d1d5db;
+}
+
+/* ===== AUTH ===== */
+.auth-container {
+  background: #ffffff;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(225,0,0,0.2);
+  overflow: hidden;
+}
+
+/* Tabs */
+.auth-tabs {
+  display: flex;
+}
+
+.auth-tabs a {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+  background-color: #f4f4f4;
+}
+
+.auth-tabs a.active {
+  background-color: #ffffff;
+  color: #c23642;
+  border-bottom: 3px solid #c23642;
+}
+
+/* Form */
+.auth-form {
+  padding: 30px;
+}
+
+.auth-form h2 {
+  margin-bottom: 5px;
+  color: #1e1e2f;
+}
+
+.auth-form p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-form button {
+  padding: 12px;
+  background-color: #e5466e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #c23642;
+}
